@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RasaRiang Bistro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <div class="logo">
+    <img src="logo rasariang bistro.png" alt="RasaRiang Bistro Logo">
+    <span>RasaRiang Bistro</span>
+  </div>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home" class="intro">
+    <div class="intro-overlay"></div>
+    <div class="intro-text">
+      <p class="subtitle">RasaRiang Bistro</p>
+      <h1>Rasa Nusantara, <br> Sentuhan Modern</h1>
+      <div class="buttons">
+        <a href="#menu" class="btn primary">Lihat Menu</a>
+        <a href="#contact" class="btn secondary">Hubungi Kami</a>
+      </div>
+    </div>
+  </section>
+
+    <section id="menu" class="menu-andalan">
+    <h2>Menu Andalan</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>No.</th>
+                <th>Nama Menu</th>
+                <th>Harga</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1.</td>
+                <td>Nasi Campur RasaRiang
+                <br>
+                <span class="desc">(beras uduk wangi, sambal korek, ayam bakar bumbu kelapa, tempe goreng rempah, lalapan, kerupuk)</span>
+                </td>
+                <td>Rp48.000,00</td>
+            </tr>
+            <tr>
+                <td>2.</td>
+                <td>Sate Sambel Jeruk (5 tusuk)
+                <br>
+                <span class="desc">(sate ayam, sambal jeruk pedas-manis, acar timun jeruk, lontong kecil)</span>
+                </td>
+                <td>Rp36.000,00</td>
+            </tr>
+            <tr>
+                <td>3.</td>
+                <td>Rendang Taco
+                <br>
+                <span class="desc">(isian rendang slow-cook, salsa nanas pedas, daun kemangi, tortilla gandum)</span>
+                </td>
+                <td>Rp42.000,00</td>
+            </tr>
+            <tr>
+                <td>4.</td>
+                <td>Mie Jawa Salted Egg
+                <br>
+                <span class="desc">(mie telur, saus salted egg, potongan ayam suwir, bawang goreng, daun bawang)</span>
+                </td>
+                <td>Rp35.000,00</td>
+            </tr>
+            <tr>
+                <td>5.</td>
+                <td>Gado-Gado Bowl
+                <br>
+                <span class="desc">(aneka sayur rebus, tahu & tempe, telur, bumbu kacang kental, kerupuk)</span>
+                </td>
+                <td>Rp30.000,00</td>
+            </tr>
+            <tr>
+                <td>6.</td>
+                <td>Es Kopyor Lychee
+                <br>
+                <span class="desc">(es kopyor, sirup lychee, nata de coco, potongan buah)</span>
+                </td>
+                <td>Rp22.000,00</td>
+            </tr>
+            <tr>
+                <td>7.</td>
+                <td>Kopi Kluwek Latte
+                <br>
+                <span class="desc">(espresso + susu + sentuhan kluwek manis tipis untuk aroma unik)</span>
+                </td>
+                <td>Rp28.000,00</td>
+            </tr>
+        </tbody>
+    </table>
+    </section>
+
+
+  <section id="contact" class="contact-us">
+    <h2>Hubungi Kami</h2>
+    <form action="/proses-form" method="post">
+      <label for="nama">Nama Lengkap</label>
+      <input type="text" name="nama" id="nama" placeholder="Masukkan nama Anda" required>
+
+      <label for="email">Email</label>
+      <input type="email" name="email" id="email" placeholder="examples@gmail.com" required>
+
+      <label for="pesanan">Catatan Pesanan</label>
+      <textarea name="pesanan" id="pesanan" rows="5" placeholder="Masukkan daftar pesanan Anda"></textarea>
+
+      <button type="submit">Kirim</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 RasaRiang Bistro | All Rights Reserved</p>
+  </footer>
+</body>
+</html>
